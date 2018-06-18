@@ -14,12 +14,11 @@ elongate the box to to a floor shape and rename them both. (I just eyeballed it 
 - add physics to egg and floor.. turn off movement on floor.
 
 ### Make a Collision Events Script on the Egg object
-to this script we will add 3 methods
-`using System.Collections;
+to this script we will add 3 methods:
+
+'using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-
-
 
 public class CollisionEvents : MonoBehaviour {
 
@@ -43,10 +42,9 @@ public class CollisionEvents : MonoBehaviour {
 	}
 	
 	// Update is called once per frame
-	void Update () {
-		
+	void Update () {	
 	}
-}`
+}'
 
 - add extra box
 - create cloning script.
