@@ -61,4 +61,7 @@ create this script on an empty game object that you can rename cloner. We will m
 
 
 https://unity3d.com/learn/tutorials/topics/physics/detecting-collisions-oncollisionenter
+
+https://unity3d.com/learn/tutorials/topics/physics/rigidbodies
+
 -end
