@@ -58,7 +58,18 @@ create this script on an empty game object that you can rename cloner. We will m
          
      }
 ```
+### Get Script
 
+```
+	public GameObject cloneScript;
+	
+	void OnCollisionExit (Collision collision)
+	{
+	//	Debug.Log("Exit called...");
+	cloneScript.GetComponent<AddElements>().makeObject();
+	
+	}
+```
 
 https://unity3d.com/learn/tutorials/topics/physics/detecting-collisions-oncollisionenter
 
