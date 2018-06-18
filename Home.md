@@ -38,15 +38,24 @@ to this script we will add 3 methods:
 create this script on an empty game object that you can rename cloner. We will make this script with public variables for the GameObjects so that we can drag and drop what we want to clone. Lets start by just making sure we can get spacebar input by adding this to your new Clone Script
 
 ```			
-	void Update () {
-				if (Input.GetKeyDown("space"))
-		{
-			Instantiate(GoCopy ,GoStart.transform.position, GoStart.transform.rotation);
-		}
-	}
+    void Update()
+    {
+        if (Input.GetKeyDown("space"))
+        {
+            Debug.Log("spacebar");
+        }
+    }
 ```
 
 - add extra box
 - create cloning script.
 
+
+```
+     if(collide.gameObject.name == "floor")        
+     {
+         Destroy(gameObject);
+         
+     }
+```
 -end
