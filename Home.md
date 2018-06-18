@@ -47,18 +47,54 @@ create this script on an empty game object that you can rename cloner. We will m
     }
 ```
 
-- add extra box
-- create cloning script.
+
+### Create Public Game Objects for Object to Clone and Start
+```
+public class AddElements : MonoBehaviour {
+	public GameObject startGo;
+	public GameObject copyGo;
+```
 
 
+### Create Instantiate
 ```
-     if(collide.gameObject.name == "floor")        
-     {
-         Destroy(gameObject);
-         
-     }
+public class AddElements : MonoBehaviour {
+	public GameObject startGo;
+	public GameObject copyGo;
+
+    void Update()
+    {
+        if (Input.GetKeyDown("space"))
+        {
+            Debug.Log("spacebar");
+	    Vector3 startPos;
+            Quaternion startRotation;
+
+	    startPos = startGo.transform.position;
+            startRotation = startGo.transform.rotation; 
+	    Instantiate(copyGo,startPos,startRotation);
+        }
+    }
 ```
-### Get Script
+
+
+### Move Instantiate to its own Method
+```
+	public void makeObject ()
+	{
+		//Debug.Log("space key was pressed");
+		Vector3 startPos;
+		Quaternion startRotation;
+
+		startPos = startGo.transform.position;
+		startRotation = startGo.transform.rotation; 
+		Instantiate(copyGo,startPos,startRotation);
+	}
+
+```
+
+
+### Use Use Cloning Script from Egg
 
 ```
 	public GameObject cloneScript;
@@ -69,6 +105,15 @@ create this script on an empty game object that you can rename cloner. We will m
 	cloneScript.GetComponent<AddElements>().makeObject();
 	
 	}
+```
+
+### Activate on exit of floor
+
+```
+     if(collide.gameObject.name == "floor")        
+     {
+         //Do Something 
+     }
 ```
 
 https://unity3d.com/learn/tutorials/topics/physics/detecting-collisions-oncollisionenter
